@@ -1,0 +1,9 @@
+
+<launch>
+    
+    <rosparam command="load" file="$(find lv_calibration)/launch/cfg7.yaml" />
+    <param name="/data_path" value="/home/xinke/SensorCalibration2/src/lv_calibration/data/1760589559"/>
+
+    <node pkg="lv_calibration" type="lv_calibration5" name="lv_calibration5" output="screen"/>
+
+</launch>

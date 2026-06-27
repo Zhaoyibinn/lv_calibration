@@ -1,0 +1,41 @@
+/**:
+  ros__parameters:
+    Mode: 0
+    MeasureNumbers: 5
+    SensorType: "LIVOX"
+
+    LidarTopic: "/livox/lidar"
+    CameraTopic: "/camera/color/image_raw"
+    Camera_Topic: "/camera/color/image_raw"
+    DepthTopic: "/camera/aligned_depth_to_color/image_raw"
+    RgbdCloudTopic: "/realsense/color_cloud"
+    LidarFrame: "livox_frame"
+    enable_rgbd_cloud: true
+    depth_scale: 0.001
+    depth_min: 0.1
+    depth_max: 10.0
+    rgbd_stride: 2
+    lidar_accumulate_time: 3.0
+    visualize_result: true
+
+    # Initial transform convention:
+    # LiDAR -> camera, P_camera = init_rot * P_lidar + init_tran.
+    init_tran: [0.0376339, -0.0643819, -0.0118444]
+    init_rot: [-0.0122812, -0.999882, -0.00903883, 
+              0.542019, 0.000939108, -0.840364, 
+              0.840277, -0.0152206, 0.541946]
+               
+
+    camera_info:
+      camera_matrix:
+        data: [919.8876953125, 0.0, 646.6534423828125,
+               0.0, 919.4791259765625, 362.0086975097656,
+               0.0, 0.0, 1.0]
+      distortion_coefficients:
+        data: [0.0, 0.0, 0.0, 0.0, 0.0]
+      image_width: 1280
+      image_height: 720
+      distortion_model: "plumb_bob"
+
+    # Used by lv_calibration5/offline calibration.
+    data_path: ""

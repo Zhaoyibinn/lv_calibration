@@ -1,0 +1,10 @@
+
+<launch>
+
+  <rosparam command="load" file="$(find lv_calibration)/launch/cfg3.yaml" />
+
+	<node pkg="lv_calibration" type="lv_calibration3" name="lv_calibration3" output="screen"/>
+
+  <node pkg="rviz" type="rviz" name="visual" args="-d $(find lv_calibration)/rviz/visual.rviz" />
+
+</launch>
